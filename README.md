@@ -1,6 +1,48 @@
 # Signal Canvas
 
-一个不依赖 AI 的图形化交易策略原型。用户通过拖放指标模块、连接条件节点和设置资金参数，完成策略搭建、回测及参数敏感性分析。仓库同时包含原生 macOS 26 SwiftUI 应用和 Web 原型。
+<p align="center">
+  <img src="docs/images/social-preview.jpg" alt="Signal Canvas — visual strategy building and backtesting" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://bananainkl.github.io/project-trader-open-source/"><strong>在线体验</strong></a> ·
+  <a href="#快速开始">快速开始</a> ·
+  <a href="https://github.com/Bananainkl/project-trader-open-source/issues">问题与建议</a> ·
+  <a href="https://github.com/Bananainkl/project-trader-open-source/discussions">讨论区</a>
+</p>
+
+<p align="center">
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2ea44f">
+  <img alt="macOS 26" src="https://img.shields.io/badge/macOS-26-111827?logo=apple">
+  <img alt="Web prototype" src="https://img.shields.io/badge/Web-live_demo-22c55e">
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/Bananainkl/project-trader-open-source?style=flat">
+</p>
+
+一个不依赖 AI 的图形化交易策略实验室。拖放指标、连接条件、设置资金参数，然后在同一个画布里完成策略编排、回测、交易复盘和参数敏感性分析。
+
+> 适合产品原型研究、量化策略交互探索和回测教学。当前使用确定性 DEMO 行情，不构成投资建议。
+
+## 为什么是 Signal Canvas
+
+- **看得见的策略逻辑**：用节点和连线表达指标共振、进出场与风控，不必先写策略 DSL。
+- **一次运行得到完整反馈**：资金曲线、K 线信号、交易明细和敏感性分析同时生成。
+- **双端原型**：Web 版本便于立即体验，SwiftUI 版本用于探索原生 macOS 交互。
+- **确定性可复现**：演示行情固定生成，便于比较参数与验证产品链路。
+
+<p align="center">
+  <img src="docs/images/product-screenshot.png" alt="Signal Canvas strategy graph and backtest dashboard" width="100%">
+</p>
+
+## 快速开始
+
+```bash
+git clone https://github.com/Bananainkl/project-trader-open-source.git
+cd project-trader-open-source
+npm ci
+npm run dev
+```
+
+打开 `http://localhost:5173`，或直接访问[在线 Demo](https://bananainkl.github.io/project-trader-open-source/)。
 
 ## 已实现
 
