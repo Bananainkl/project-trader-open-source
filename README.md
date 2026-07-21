@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://bananainkl.github.io/project-trader-open-source/"><strong>在线体验</strong></a> ·
-  <a href="#快速开始">快速开始</a> ·
-  <a href="https://github.com/Bananainkl/project-trader-open-source/issues">问题与建议</a> ·
-  <a href="https://github.com/Bananainkl/project-trader-open-source/discussions">讨论区</a>
+  <a href="https://bananainkl.github.io/project-trader-open-source/"><strong>在线体验 / Live Demo</strong></a> ·
+  <a href="#快速开始">快速开始 / Quick Start</a> ·
+  <a href="https://github.com/Bananainkl/project-trader-open-source/issues">问题与建议 / Issues</a> ·
+  <a href="https://github.com/Bananainkl/project-trader-open-source/discussions">讨论区 / Discussions</a>
 </p>
 
 <p align="center">
@@ -18,9 +18,17 @@
   <img alt="GitHub stars" src="https://img.shields.io/github/stars/Bananainkl/project-trader-open-source?style=flat">
 </p>
 
-一个不依赖 AI 的图形化交易策略实验室。拖放指标、连接条件、设置资金参数，然后在同一个画布里完成策略编排、回测、交易复盘和参数敏感性分析。
+## 中文简介
+
+Signal Canvas 是一个不依赖 AI 的图形化交易策略实验室。拖放指标、连接条件、设置资金参数，然后在同一个画布里完成策略编排、回测、交易复盘和参数敏感性分析。
 
 > 适合产品原型研究、量化策略交互探索和回测教学。当前使用确定性 DEMO 行情，不构成投资建议。
+
+## English Overview
+
+Signal Canvas is a visual, AI-free laboratory for building and backtesting trading strategies. Drag indicators onto a canvas, connect entry, exit, and risk conditions, configure capital assumptions, and review equity curves, trades, and parameter sensitivity in one reproducible workflow.
+
+It is designed for product prototyping, interactive quantitative-strategy exploration, and backtesting education. The current market series is deterministic demo data and must not be used for investment decisions.
 
 ## 为什么是 Signal Canvas
 
